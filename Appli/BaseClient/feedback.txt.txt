@@ -1,0 +1,8 @@
+Requete HTTP : 
+GET / HTTP/1.1\n\n
+
+revoir le fichier base.cpp (commentaires, buffer Tx/Rx)
+
+Projet Qt => Projet Non-Qt
+
+ftp.novell.com/21 OK => 
